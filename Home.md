@@ -1,5 +1,5 @@
 Welcome to the HungryFerals wiki!  
-Cool, I'll finally be able to structure my knowledge about mod.  
+The world has changed and become much more voracious. For some reason, some creatures have significantly increased their appetite. Maybe you'll become their new friend... or lunch.  
   
 **En pages**  
 [Mobs](https://github.com/Obzorooo/HungryFerals/wiki/Mobs)
