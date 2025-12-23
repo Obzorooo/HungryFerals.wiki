@@ -1,4 +1,4 @@
 Test
 Test
-Test/n 
+Test \n
 [Alpha Sheep](https://github.com/Obzorooo/HungryFerals/wiki/Alpha-Sheep)
