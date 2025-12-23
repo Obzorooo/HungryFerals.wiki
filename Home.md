@@ -12,10 +12,10 @@ The world has changed and become much more voracious. For some reason, some crea
   
 **Ru pages**  
 [Мобы](https://github.com/Obzorooo/HungryFerals/wiki/Мобы)  
-[Фатальное воре](https://github.com/Obzorooo/HungryFerals/wiki/Fatal-vore)  
-[Эндо воре](https://github.com/Obzorooo/HungryFerals/wiki/Endo-vore)  
-[Приручение](https://github.com/Obzorooo/HungryFerals/wiki/Taming)  
-[Конфигурация](https://github.com/Obzorooo/HungryFerals/wiki/Configuration)  
+[Фатальное воре](https://github.com/Obzorooo/HungryFerals/wiki/Фатал-воре)  
+[Эндо воре](https://github.com/Obzorooo/HungryFerals/wiki/Эндо-воре)  
+[Приручение](https://github.com/Obzorooo/HungryFerals/wiki/Приручение)  
+[Конфигурация](https://github.com/Obzorooo/HungryFerals/wiki/Конфигурация)  
 [Другое](https://github.com/Obzorooo/HungryFerals/wiki/Другое)  
 
   
