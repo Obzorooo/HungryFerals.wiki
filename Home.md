@@ -7,14 +7,16 @@ The world has changed and become much more voracious. For some reason, some crea
 [Endo vore](https://github.com/Obzorooo/HungryFerals/wiki/Endo-vore)  
 [Timing](https://github.com/Obzorooo/HungryFerals/wiki/Taming)  
 [Configuration](https://github.com/Obzorooo/HungryFerals/wiki/Configuration)  
+[Other](https://github.com/Obzorooo/HungryFerals/wiki/Other)  
 
   
 **Ru pages**  
-[Мобы](https://github.com/Obzorooo/HungryFerals/wiki/Mobs)  
+[Мобы](https://github.com/Obzorooo/HungryFerals/wiki/Мобы)  
 [Фатальное воре](https://github.com/Obzorooo/HungryFerals/wiki/Fatal-vore)  
 [Эндо воре](https://github.com/Obzorooo/HungryFerals/wiki/Endo-vore)  
 [Приручение](https://github.com/Obzorooo/HungryFerals/wiki/Taming)  
 [Конфигурация](https://github.com/Obzorooo/HungryFerals/wiki/Configuration)  
+[Другое](https://github.com/Obzorooo/HungryFerals/wiki/Другое)  
 
   
 <a href="https://iimg.su/i/vIPnl0"><img src="https://s5.iimage.su/s/23/gvIPnl0x1w2WhuOhesA4XOXZvWuHLDo72GCzreDi.png"></a>
