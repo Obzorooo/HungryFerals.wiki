@@ -6,9 +6,12 @@ En pages
   
 Ru pages
 
+```diff
 - text in red
 + text in green
 ! text in orange
 # text in gray
+@@ text in purple (and bold)@@
+```
   
 <a href="https://iimg.su/i/vIPnl0"><img src="https://s5.iimage.su/s/23/gvIPnl0x1w2WhuOhesA4XOXZvWuHLDo72GCzreDi.png"></a>
