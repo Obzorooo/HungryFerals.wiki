@@ -1,1 +1,3 @@
 <a href="https://iimg.su/i/VOBvJv"><img src="https://s5.iimage.su/s/23/gVOBvJvxQALCBKqT3bnZmRtLzPnczWCw3ajiYiBf.png"></a>
+An extremely curious horse that has been trying to swallow various things since childhood. Perhaps sometimes they can inadvertently digest their prey due to carelessness.  
+This friendly, voracious creature sometimes indulges in offering someone to become its prey. It can also serve as a good vehicle, but in its own unique way.
