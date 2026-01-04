@@ -1,1 +1,3 @@
 <a href="https://iimg.su/i/2e9kFt"><img src="https://s5.iimage.su/s/23/g2e9kFtxtQ7kpluRSGt4vSknZ7wsj8hP71RGUUaY.png"></a>
+This wolf grew up in much harsher conditions than the others, which forced it to look for extreme ways to feed itself.  
+They are recognized by other wolves as leaders.They are much more aggressive than other voracious creatures, and they are also able to temporarily strengthen the surrounding wolves to attack.
